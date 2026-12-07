@@ -527,8 +527,6 @@ Each team member answered these questions individually:
 
 ### Aden Pierce
 
-Aden Pierce
-
 I enjoyed this project because we were able to take what we learned throughout the semester and apply it to something that I actually find interesting outside of engineering. What surprised me most was how much a few outliers could affect our results. Going into the project, I expected some of the relationships between company financials and stock prices to be more straightforward than they actually were. I learned that just because a statistical test gives you a result does not necessarily mean it tells the whole story. It is important to understand the data, recognize its limitations, and consider different ways of analyzing it. If I were to do this project again, I would spend more time exploring the dataset beforehand and potentially use data from multiple years to see how consistent our findings are.
 
 Looking back on this semester, I definitely feel more confident in my ability to use Python and approach problems that I may not immediately know how to solve. I think I have improved at troubleshooting and breaking down more complicated problems, although my time management could still use some improvement. The lectures, labs, and assignments helped build a foundation that we were able to apply throughout this project. I also appreciated having the freedom to choose a topic that interested us because it made the assignment feel more meaningful. One suggestion I would have is to incorporate smaller, open-ended assignments throughout the semester that give students opportunities to apply what they have learned without necessarily having a step-by-step guide.
