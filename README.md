@@ -527,11 +527,14 @@ Each team member answered these questions individually:
 
 ### Aden Pierce
 
-*To be written by Aden.*
+Aden Pierce
+
+I enjoyed this project because we were able to take what we learned throughout the semester and apply it to something that I actually find interesting outside of engineering. What surprised me most was how much a few outliers could affect our results. Going into the project, I expected some of the relationships between company financials and stock prices to be more straightforward than they actually were. I learned that just because a statistical test gives you a result does not necessarily mean it tells the whole story. It is important to understand the data, recognize its limitations, and consider different ways of analyzing it. If I were to do this project again, I would spend more time exploring the dataset beforehand and potentially use data from multiple years to see how consistent our findings are.
+
+Looking back on this semester, I definitely feel more confident in my ability to use Python and approach problems that I may not immediately know how to solve. I think I have improved at troubleshooting and breaking down more complicated problems, although my time management could still use some improvement. The lectures, labs, and assignments helped build a foundation that we were able to apply throughout this project. I also appreciated having the freedom to choose a topic that interested us because it made the assignment feel more meaningful. One suggestion I would have is to incorporate smaller, open-ended assignments throughout the semester that give students opportunities to apply what they have learned without necessarily having a step-by-step guide.
+
 
 ### Grant Tiller
-
-**The project**
 
 Overall, I thought the process was pretty smooth. I like tackling one problem at a time, and breaking the project into separate questions made it much easier to handle all the data and everything we had to work through.
 
@@ -545,15 +548,13 @@ From this approach, I realized that automating the analysis makes it much easier
 
 If I did this project again, I would use data from multiple points in time instead of a single snapshot. I would also write the code so you could feed in any dataset and it would run the same analysis. That way, we could compare different time periods and see whether our results were a one-time thing in this dataset or an actual trend.
 
-**My growth this semester**
-
 Looking back at how far I've come since the start of the course and the start of this project, I feel a lot more confident in my engineering skills and in my ability to solve problems with Python.
 
 I feel better about my coding skills and my problem-solving skills, especially in how I approach a new problem: how to look at it, break it down, and figure out where to start.
 
 I think my study and work habits have improved this semester, mostly because of the amount of work I had to do. As my classes get harder the deeper I get into engineering, I've had to be more proactive, put more time into learning the material, and actually follow a plan instead of just studying a little here and there.
 
-For feedback on this assignment, I thought it was very interesting, and being able to choose a topic we were actually interested in made it a lot better. I enjoyed that part a lot.
+For feedback on this assignment, I thought it was very interesting, and being able to choose a topic we were actually interested in made it a lot better. I enjoyed that part a lot. 
 
 As for the lectures, labs, and assignments, I think the assignments built on each other and gave us the tools we needed to complete a project like this, and the lectures helped us understand what those tools do and how to use them. Overall, I think it all worked well together. One suggestion is that more code-heavy lectures, or more problem solving in Python instead of hypothetical examples, could be useful.
 
