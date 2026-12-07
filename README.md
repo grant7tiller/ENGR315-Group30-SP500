@@ -531,7 +531,31 @@ Each team member answered these questions individually:
 
 ### Grant Tiller
 
-*To be written by Grant.*
+**The project**
+
+Overall, I thought the process was pretty smooth. I like tackling one problem at a time, and breaking the project into separate questions made it much easier to handle all the data and everything we had to work through.
+
+What surprised me was how important it was to run several different statistical tests on the same question, and how many kinds of tests there are. Before this project, I didn't realize that one test, like a t-test, can give a different answer than another test, like Mann–Whitney or a correlation, on the same data. Seeing that showed me why checking a result in more than one way matters.
+
+From the questions we asked, I learned that all three of our topics showed a statistically significant relationship. It was interesting that every variable we picked had a clear effect in our analysis, even though some of the effects were smaller than others.
+
+About the data itself, I learned that a few outliers can skew the results so much that they could have ruined the project. A handful of companies with extreme or unusual values had a huge effect on our results, so looking at what happens with and without those companies turned out to be really important. Sometimes taking out companies with clear outliers or something unusual going on gives a better picture of the overall trend.
+
+From this approach, I realized that automating the analysis makes it much easier to digest a large amount of data at once, and that Python gives you a lot of ways to find your own answers instead of relying on someone else's.
+
+If I did this project again, I would use data from multiple points in time instead of a single snapshot. I would also write the code so you could feed in any dataset and it would run the same analysis. That way, we could compare different time periods and see whether our results were a one-time thing in this dataset or an actual trend.
+
+**My growth this semester**
+
+Looking back at how far I've come since the start of the course and the start of this project, I feel a lot more confident in my engineering skills and in my ability to solve problems with Python.
+
+I feel better about my coding skills and my problem-solving skills, especially in how I approach a new problem: how to look at it, break it down, and figure out where to start.
+
+I think my study and work habits have improved this semester, mostly because of the amount of work I had to do. As my classes get harder the deeper I get into engineering, I've had to be more proactive, put more time into learning the material, and actually follow a plan instead of just studying a little here and there.
+
+For feedback on this assignment, I thought it was very interesting, and being able to choose a topic we were actually interested in made it a lot better. I enjoyed that part a lot.
+
+As for the lectures, labs, and assignments, I think the assignments built on each other and gave us the tools we needed to complete a project like this, and the lectures helped us understand what those tools do and how to use them. Overall, I think it all worked well together. One suggestion is that more code-heavy lectures, or more problem solving in Python instead of hypothetical examples, could be useful.
 
 ### Sawyer Dole
 
