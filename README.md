@@ -559,7 +559,9 @@ As for the lectures, labs, and assignments, I think the assignments built on eac
 
 ### Sawyer Dole
 
-*To be written by Sawyer.*
+I enjoyed this project because it gave us the opportunity to apply what we learned throughout the semester to a topic outside of engineering that is relevant to our lives. One thing that surprised me was how much a few outliers could influence the results of our statistical tests. This was especially apparent when comparing earnings per share to stock price, where removing influential data points significantly changed our R² value. I learned the importance of cleaning data, using multiple statistical methods, and understanding the limitations of a dataset before drawing conclusions. If I were to do this project again, I would spend more time exploring the dataset before beginning the analysis and potentially use historical data to see if our conclusions hold true over time.
+
+Throughout this semester, I have become more comfortable using Python to analyze data and solve problems. This project helped bring together many of the concepts we learned individually throughout the lectures, labs, and assignments. I think my approach to problem-solving has improved, especially when it comes to breaking down larger problems into smaller steps and troubleshooting code. One area I could improve on is starting assignments earlier to give myself more time to work through issues. I liked having the freedom to choose a dataset that interested us for the final project. I think incorporating more open-ended, real-world examples into the labs throughout the semester would help students prepare for this type of assignment.
 
 ---
 
